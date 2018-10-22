@@ -8,7 +8,7 @@ Hosting a website, Dev*Ops style
 1. Intro to some security considerations of the hosting / app.
 
 # Disclaimer
-If you're thinking "Hey Maintainer, you said security considerations, that mean you're responsible for right?"
+If you're thinking "Hey Maintainer, you said security considerations, that mean you're responsible right?"
 
 Sorry - None of us involved with this project accept any responsibility for your use of anything here.  
 
