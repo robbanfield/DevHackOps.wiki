@@ -3,7 +3,5 @@ Take the [AWS Example](https://docs.aws.amazon.com/efs/latest/ug/wt2-apache-web-
 
 Design is a full (Apache/Nginx- tbd) web server with content backed by EFS.
 
-![High-level Web Server Diagram](https://github.com/robbanfield/DevOpsHack/blob/master/docs/wiki/images/Simple WebServer.png)
-
-
+![High-level Web Server Diagram](https://github.com/robbanfield/DevHackOps/blob/master/docs/wiki/images/SimpleWebServer.png)
 
